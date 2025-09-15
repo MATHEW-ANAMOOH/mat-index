@@ -1,0 +1,33 @@
+.left-page{
+    flex: 3;
+}
+
+.top-story{
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.top-story-container img{
+    width: 100%;
+}
+
+.label{
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    background: blue;
+    color: white;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.top-story-headline{
+    position: absolute;
+    bottom: 0;
+    left: 5px;
+    right: 0;
+}
+
+.top-story-headline h2{
+    color: white;
+}

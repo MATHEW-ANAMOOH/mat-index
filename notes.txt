@@ -1,0 +1,21 @@
+WE HAVE 3 TYPES OF CSS
+1. Inline styling--> Is when you add the styling inside
+    your html tags.-- Not recommended
+
+2. Internal styling--> This is when you create a style
+    component and add your styling.
+
+3. External styling---Recommended --> This is when you
+    create a css file eg(style.css) and link it inside
+    your html file
+
+
+
+TWO IMPORTANT COMPONENTS
+1. CLASS---Container or a variable. You start a class with a dot(.)
+
+2. ID---Container or a variable. You start an ID with hash(#)
+
+TWO POSITIONS
+1. PADDING--->Create  spaces   between items / elements
+2. MARGIN--->Create spaces around an item or element

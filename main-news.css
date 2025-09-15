@@ -1,0 +1,41 @@
+.main-news{
+    margin-top: 20px;
+}
+
+.news-heading{
+    align-items: center;
+    display: flex;
+}
+
+.news-label{
+    background: red;
+    color: white;
+    font-weight: bold;
+}
+
+.red-line{
+    background: red;
+    height: 5px;
+    margin-left: 10px;
+    flex-grow: 1;
+}
+
+
+.new-card{
+    display: grid;
+    margin-top: 20px;
+    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.news-item{
+display: flex;
+background: rgb(236, 233, 233);
+border-radius: 4px;
+padding: 8px;
+}
+
+.news-text h5{
+font-size: 20px;
+margin: 0;
+}

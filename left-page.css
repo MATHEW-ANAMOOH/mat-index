@@ -1,0 +1,10 @@
+.right-page{
+    flex: 1;
+}
+
+.listen-live{
+    background: black;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
